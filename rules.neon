@@ -1,0 +1,9 @@
+services:
+    -
+        class: IanFlanagan\PhpstanRules\NoMatchDefaultsOrSwitchesOnClosedFamilies\NoMatchDefaultsOnClosedFamiliesRule
+        tags:
+            - phpstan.rules.rule
+    -
+        class: IanFlanagan\PhpstanRules\NoMatchDefaultsOrSwitchesOnClosedFamilies\NoSwitchesOnClosedFamiliesRule
+        tags:
+            - phpstan.rules.rule

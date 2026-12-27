@@ -1,0 +1,52 @@
+{
+    "name": "ianflanagan1/phpstan-no-match-defaults-or-switches-on-closed-families",
+    "description": "Two PHPStan rules reporting a default arm in a match on an enum or sealed type, and a switch on one",
+    "type": "phpstan-extension",
+    "license": "MIT",
+    "keywords": [
+        "phpstan",
+        "phpstan-extension",
+        "phpstan-rule",
+        "enum",
+        "sealed",
+        "match",
+        "static analysis"
+    ],
+    "authors": [
+        {
+            "name": "Ian Flanagan"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "phpstan/phpstan": "^2.4"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.32",
+        "nikic/php-parser": "^5.6",
+        "phpunit/phpunit": "^12.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "IanFlanagan\\PhpstanRules\\NoMatchDefaultsOrSwitchesOnClosedFamilies\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "IanFlanagan\\PhpstanRules\\NoMatchDefaultsOrSwitchesOnClosedFamilies\\Tests\\": "tests/"
+        },
+        "classmap": [
+            "tests/data/"
+        ]
+    },
+    "extra": {
+        "phpstan": {
+            "includes": [
+                "rules.neon"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
